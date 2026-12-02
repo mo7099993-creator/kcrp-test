@@ -1,1 +1,146 @@
-<h1>kcrp.qd.je works!</h1>
+<!doctype html>
+<html lang="ku" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KCRP</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    overflow-x: hidden;
+    text-align: center;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #fff;
+    background: linear-gradient(-45deg, #050505, #140606, #330909, #101010, #050505);
+    background-size: 400% 400%;
+    animation: sky 14s ease infinite;
+  }
+  @keyframes sky { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+
+  /* walking text */
+  .walk {
+    width: 100%;
+    direction: ltr;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 12px 0;
+    background: rgba(0,0,0,0.4);
+    font-weight: bold;
+    color: #ffd60a;
+  }
+  .track { display: inline-flex; animation: walk 18s linear infinite; }
+  .track span { direction: rtl; min-width: 100vw; padding: 0 24px; }
+  @keyframes walk { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  /* floating lights */
+  .dot {
+    position: fixed;
+    bottom: -30px;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    pointer-events: none;
+    animation: rise linear infinite;
+  }
+  @keyframes rise {
+    to { transform: translateY(-115vh) scale(1.8); opacity: 0; }
+  }
+
+  main {
+    position: relative;
+    z-index: 1;
+    width: calc(100% - 40px);
+    max-width: 420px;
+    margin: 32px 0;
+    padding: 40px 24px;
+    background: rgba(0,0,0,0.7);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 6px;
+    box-shadow: 0 0 40px rgba(193,18,31,0.45);
+    animation: enter 1s ease both;
+  }
+  @keyframes enter { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: none; } }
+
+  h1 {
+    direction: ltr;
+    font-size: 72px;
+    letter-spacing: 4px;
+    background: linear-gradient(90deg, #b8860b, #ffd700, #fff1a8, #b8860b);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shine 4s linear infinite;
+  }
+  @keyframes shine { to { background-position: -300% 0; } }
+
+  h2 { margin: 14px 0; font-size: 23px; }
+  p { line-height: 2; color: #d0d0d0; margin-bottom: 30px; }
+  a {
+    display: block;
+    padding: 17px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #7a0000, #c1121f);
+    color: #fff;
+    font-size: 19px;
+    font-weight: bold;
+    text-decoration: none;
+    animation: pulse 1.8s infinite;
+  }
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(193,18,31,0.7); }
+    100% { box-shadow: 0 0 0 18px rgba(193,18,31,0); }
+  }
+  a:active { transform: scale(0.96); }
+  footer { padding: 16px; font-size: 13px; color: #888888; }
+  .ip { margin-bottom: 24px; padding: 14px; border: 1px dashed #ffd700; border-radius: 4px; color: #ffd700; }
+  .contact { margin-top: 32px; padding-top: 20px; border-top: 1px solid #444; }
+  .contact p { margin-bottom: 10px; }
+  .contact b { display: inline-block; font-size: 20px; color: #ffd700; user-select: all; }
+</style>
+</head>
+<body>
+  <div class="walk">
+    <div class="track">
+      <span>🔥 ب خێر هاتی بۆ KCRP ⚔️ SA-MP Role Play ❗ IP ب زوویی 🎮</span>
+      <span>🔥 ب خێر هاتی بۆ KCRP ⚔️ SA-MP Role Play ❗ IP ب زوویی 🎮</span>
+    </div>
+  </div>
+
+  <main>
+    <h1>KCRP</h1>
+    <h2>ب خێر هاتی بۆ KCRP</h2>
+    <p>جڤاکەکا کوردی یا ڕۆڵ پلەی. وەرە د ناڤ دیسکۆردا مە دا، دا کو ئاگەهداری هەمی نووچە و پێزانینان ببی.</p>
+    <div class="ip">IP سێرڤەری: <b>ب زوویی ⏳</b></div>
+    <p>سێرڤەرێ SA-MP Role Play ب کوردی. ل ڤێرە تو دشێی ژیانەکا نوی دەست پێ بکەی: کار بکەی، پارە کۆم بکەی، ترومبێل و خانی بکڕی، و ببی پۆلیس، دکتۆر یان ئەندامێ گرۆپەکێ.</p>
+    <p>📜 یاسایێن گرنگ:<br>ڕێزێ ل هەمی یاریکەران بگرە<br>چیت و هاک قەدەغەنە<br>بێ ئەگەر کەسێ نەکوژە (DM)<br>ب ترومبێلێ خەلکێ نەکوژە (VDM)</p>
+    <a href="https://discord.gg/TRNbAUEZb" target="_blank" rel="noopener">تێکەلی دیسکۆردا مە ببە</a>
+    <div class="contact">
+      <p>📩 ئەگەر تە پێدڤی ب هەر تشتەکی هەبیت، پەیوەندیێ ب مە بکە.<br>ئەڤە ئەکاونتێ منێ فەرمی یە ل دیسکۆردێ، من چ ئەکاونتێن دی نینن:</p>
+      <b dir="ltr">mohammed_zakhoy</b>
+    </div>
+  </main>
+
+  <footer dir="ltr">© 2026 KCRP. All Rights Reserved.<br>Created by Shex</footer>
+
+<script>
+  const colors = ['#ff3b00', '#ff8c00', '#ffb000'];
+  for (let i = 0; i < 25; i++) {
+    const d = document.createElement('i');
+    d.className = 'dot';
+    const c = colors[i % colors.length];
+    d.style.left = Math.random() * 100 + 'vw';
+    d.style.background = c;
+    d.style.boxShadow = '0 0 12px ' + c;
+    d.style.animationDuration = 6 + Math.random() * 8 + 's';
+    d.style.animationDelay = -Math.random() * 10 + 's';
+    document.body.appendChild(d);
+  }
+</script>
+</body>
+</html>
